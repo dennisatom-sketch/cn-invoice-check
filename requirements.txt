@@ -1,0 +1,5 @@
+PyMuPDF>=1.25,<3
+zxing-cpp>=2.3,<4
+Pillow>=11,<14
+openpyxl>=3.1,<4
+defusedxml>=0.7,<1

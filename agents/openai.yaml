@@ -1,0 +1,4 @@
+interface:
+  display_name: "国税发票查验助手"
+  short_description: "本地提取发票信息、查重、生成 Excel 并协助在税务总局官网核验"
+  default_prompt: "用 $cn-invoice-check 整理我的发票并协助官网查验。"
